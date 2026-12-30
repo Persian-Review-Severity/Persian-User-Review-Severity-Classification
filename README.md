@@ -1,6 +1,6 @@
 # Persian User Review Severity Classification
 
-A manually labeled dataset of **2,000 Persian app reviews** (12 apps on Cafe Bazaar), annotated for the severity of the problem each review reports.
+A manually labeled dataset of **2,000 Persian app reviews** , annotated for the severity of the problem each review reports.
 
 The dataset is in [`labeled_dataset.xlsx`](labeled_dataset.xlsx).
 
