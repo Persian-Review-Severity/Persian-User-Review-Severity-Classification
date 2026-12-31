@@ -88,3 +88,5 @@ Level 1 was the most ambiguous, especially its boundary with levels 0 and 2.
 | `Metadata` | App, category, rating, date and likes |
 | `Summary` | Counts per app |
 | `Guide` | Short annotation guideline |
+
+> ⚠️ Please delete this line and commit the change.
