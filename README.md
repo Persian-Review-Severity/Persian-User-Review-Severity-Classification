@@ -89,4 +89,3 @@ Level 1 was the most ambiguous, especially its boundary with levels 0 and 2.
 | `Summary` | Counts per app |
 | `Guide` | Short annotation guideline |
 
-> ⚠️ Please delete this line and commit the change.
